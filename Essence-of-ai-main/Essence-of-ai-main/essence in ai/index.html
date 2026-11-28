@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EssenceAI Finance | Wealth Ecosystem</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Market Ticker -->
+  <div class="ticker-bar">
+    <div class="ticker-controls">
+      <span class="live-badge"><span class="dot"></span> Simulated Feed</span>
+      <button id="tickerToggleBtn" class="pause-btn">Pause</button>
+    </div>
+    <div class="ticker-items" id="tickerContainer">
+      <span>NIFTY 50 <strong>25,754.55</strong> <em class="pos">(+1.60%)</em></span>
+      <span>SENSEX <strong>83,780.43</strong> <em class="pos">(+1.63%)</em></span>
+      <span>BANK NIFTY <strong>63,040.90</strong> <em class="neg">(-0.78%)</em></span>
+      <span>INDIA VIX <strong>16.55</strong> <em class="neg">(-1.72%)</em></span>
+      <span>NASDAQ 100 <strong>26,613.90</strong> <em class="pos">(+2.18%)</em></span>
+    </div>
+  </div>
+
+  <!-- Main Header & Navigation -->
+  <header class="navbar">
+    <div class="brand">
+      <div class="logo-box">EA</div>
+      <div>
+        <div class="brand-title">Essence<span class="gold-text">AI</span> <span class="badge">FINANCE</span></div>
+        <div class="brand-sub">Solid AI Research. Solid Advice.</div>
+      </div>
+    </div>
+
+    <nav class="nav-links">
+      <button class="nav-btn active" data-target="heroSection">Overview</button>
+      <button class="nav-btn" data-target="ecosystemSection">Ecosystem</button>
+      <button class="nav-btn" data-target="sipLabSection">AI-IAP & SIP Lab</button>
+    </nav>
+
+    <button class="copilot-btn" id="openCopilotBtn">AI Copilot</button>
+  </header>
+
+  <!-- Section 1: Hero & Blueprint Builder -->
+  <section id="heroSection" class="hero-section">
+    <div class="hero-glow-orb orb-left"></div>
+    <div class="hero-glow-orb orb-right"></div>
+
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <h1>Solid <span class="gold-text">AI Research.</span><br>Solid Wealth Advice.</h1>
+        <p class="hero-desc">
+          Experience how algorithmic intelligence elevates institutional-grade investing—combining 
+          earnings sentiment analysis, QGLP factor scoring, Intelligent Advisory Portfolios (IAP), 
+          and automated strategy simulation in one unified platform.
+        </p>
+        <div class="hero-actions">
+          <button class="btn-gold" data-jump="ecosystemSection">Explore AI Research 360 →</button>
+          <button class="btn-dark" data-jump="sipLabSection">Launch SIP & Wealth Lab</button>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <h3>200+</h3>
+            <p>AI & Fundamental Screeners</p>
+          </div>
+          <div>
+            <h3>QGLP + ML</h3>
+            <p>Quality, Growth, Longevity, Price</p>
+          </div>
+          <div>
+            <h3>360°</h3>
+            <p>NLP Earnings & SWOT Engine</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blueprint Card -->
+      <div class="blueprint-card">
+        <h2>Build Your AI Portfolio Plan</h2>
+
+        <label for="goalSelect">Primary Financial Goal</label>
+        <select id="goalSelect" class="form-select">
+          <option value="wealth">Long-Term Wealth Creation (10–20 Yrs)</option>
+          <option value="retirement">Early Retirement Corpus (15–25 Yrs)</option>
+          <option value="education">Child Higher Education (8–15 Yrs)</option>
+        </select>
+
+        <label>AI Risk Appetite</label>
+        <div class="btn-group" id="heroRiskGroup">
+          <button type="button" class="toggle-opt" data-profile="Conservative">Conservative</button>
+          <button type="button" class="toggle-opt active" data-profile="Balanced">Balanced</button>
+          <button type="button" class="toggle-opt" data-profile="Growth">Growth</button>
+        </div>
+
+        <div class="slider-header">
+          <label for="heroSipSlider">Monthly Investment (SIP)</label>
+          <span id="heroSipDisplay" class="val-highlight">₹25,000 / mo</span>
+        </div>
+        <input type="range" id="heroSipSlider" min="2500" max="150000" step="2500" value="25000">
+
+        <button id="syncBlueprintBtn" class="btn-navy-full">Generate AI Blueprint & Sync Lab ↑</button>
+
+        <div class="blueprint-footer">
+          <div class="mix-top">
+            <span>Recommended AI-IAP Mix:</span>
+            <span id="heroRateBadge" class="rate-text">Est. 13% p.a.</span>
+          </div>
+          <p id="heroMixSummary">Balanced AI-IAP Core: 45% Large-Cap Core, 25% Mid-Cap Growth, 15% Index ETFs, 15% Debt & Gold.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Wealth Ecosystem Pillars -->
+  <section id="ecosystemSection" class="ecosystem-section">
+    <div class="container">
+      <div class="eco-header">
+        <div>
+          <h2>Cutting-Edge AI Wealth Ecosystem</h2>
+          <p>Integrated product architecture connecting research, advisory portfolios, algorithmic execution, and investor learning.</p>
+        </div>
+      </div>
+
+      <div class="pillar-grid">
+        <div class="pillar-card" data-jump="sipLabSection">
+          <div class="icon-badge navy">R360</div>
+          <h3>AI Research 360</h3>
+          <p>NLP earnings call sentiment, automated SWOT diagnostics, and QGLP factor scoring across sector leaders.</p>
+          <span class="pillar-link">Open AI Screener ↗</span>
+        </div>
+
+        <div class="pillar-card" data-jump="sipLabSection">
+          <div class="icon-badge gold">IAP</div>
+          <h3>Intelligent Advisory (IAP)</h3>
+          <p>Curated goal-based portfolios with automated drift rebalancing, SIP step-up modeling, and risk-adjusted allocation.</p>
+          <span class="pillar-link">Launch Wealth Lab ↗</span>
+        </div>
+
+        <div class="pillar-card" data-jump="sipLabSection">
+          <div class="icon-badge green">SX</div>
+          <h3>StratX Algo Engine</h3>
+          <p>Backtest algorithmic trading, NLP event signals, fraud detection, and regime-aware hedging in real time.</p>
+          <span class="pillar-link">Run Simulations ↗</span>
+        </div>
+
+        <div class="pillar-card" id="copilotCard">
+          <div class="icon-badge purple">AI</div>
+          <h3>RIISE AI Copilot</h3>
+          <p>Interactive AI assistant that explains QGLP metrics, compares SIP strategies, and surfaces portfolio risk alerts.</p>
+          <span class="pillar-link">Chat with Copilot ↗</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: AI-IAP & SIP Lab -->
+  <section id="sipLabSection" class="lab-section">
+    <div class="container lab-grid">
+      
+      <!-- Left Controls Panel -->
+      <div class="panel controls-panel">
+        <div class="control-block">
+          <div class="control-top">
+            <span>Monthly SIP Amount</span>
+            <span class="pill-val" id="labSipVal">₹25,000</span>
+          </div>
+          <input type="range" id="labSipSlider" min="2500" max="150000" step="2500" value="25000">
+          <div class="range-limits"><span>₹2,500</span><span>₹1,50,000</span></div>
+        </div>
+
+        <div class="control-block">
+          <div class="control-top">
+            <span>Investment Horizon</span>
+            <span class="pill-val" id="labYearsVal">15 Years</span>
+          </div>
+          <input type="range" id="labYearsSlider" min="3" max="30" step="1" value="15">
+          <div class="range-limits"><span>3 Yrs</span><span>30 Yrs</span></div>
+        </div>
+
+        <div class="control-block">
+          <div class="control-top">
+            <span>Expected Annual Return (CAGR)</span>
+            <span class="pill-val green-pill" id="labCagrVal">13% p.a.</span>
+          </div>
+          <input type="range" id="labCagrSlider" min="8" max="20" step="0.5" value="13">
+          <div class="range-limits"><span>8%</span><span>20%</span></div>
+        </div>
+
+        <div class="control-block">
+          <label class="block-label">AI Annual Step-Up Automation</label>
+          <div class="btn-group" id="stepUpGroup">
+            <button type="button" class="toggle-opt" data-step="0">No Step-Up</button>
+            <button type="button" class="toggle-opt" data-step="5">+5% / yr</button>
+            <button type="button" class="toggle-opt active" data-step="10">+10% / yr</button>
+          </div>
+        </div>
+
+        <div class="control-block">
+          <label class="block-label">AI-IAP Asset Allocation Profile</label>
+          <div class="btn-group four-col" id="labProfileGroup">
+            <button type="button" class="toggle-opt" data-profile="Conservative">Conservative</button>
+            <button type="button" class="toggle-opt active" data-profile="Balanced">Balanced</button>
+            <button type="button" class="toggle-opt" data-profile="Growth">Growth</button>
+            <button type="button" class="toggle-opt" data-profile="Aggressive">Aggressive</button>
+          </div>
+        </div>
+
+        <div class="summary-boxes">
+          <div class="stat-box">
+            <span>Total Invested</span>
+            <strong id="totalInvestedOut">₹95.32 L</strong>
+          </div>
+          <div class="stat-box">
+            <span>Est. Gain</span>
+            <strong class="green-txt" id="estGainOut">₹1.40 Cr</strong>
+          </div>
+          <div class="stat-box dark-box">
+            <span>AI Projected</span>
+            <strong id="aiProjectedOut">₹2.35 Cr</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Charts Panel -->
+      <div class="lab-right">
+        <div class="panel chart-panel">
+          <div class="chart-header">
+            <div>
+              <h3>Wealth Compounding Curve: Standard vs AI Step-Up</h3>
+              <p>Year-by-year projected corpus (in ₹ Lakhs)</p>
+            </div>
+            <span class="advantage-badge" id="advantageBadge">AI Step-Up Advantage: +₹96.28 L</span>
+          </div>
+          <canvas id="compoundingChart" width="680" height="260"></canvas>
+          <div class="chart-legend">
+            <span><i class="legend-line navy-line"></i> AI Step-Up SIP (+<span id="legendStepText">10</span>%/yr)</span>
+            <span><i class="legend-line gold-line"></i> Standard Flat SIP</span>
+          </div>
+        </div>
+
+        <div class="bottom-cards-grid">
+          <div class="panel allocation-panel">
+            <h3>AI-IAP Target Asset Allocation</h3>
+            <p id="allocationSubtitle">Balanced QGLP Portfolio Mix</p>
+            <div class="donut-wrap">
+              <canvas id="allocationChart" width="170" height="170"></canvas>
+              <ul class="alloc-list" id="allocLegendList">
+                <!-- Populated by JS -->
+              </ul>
+            </div>
+          </div>
+
+          <div class="rebalance-card">
+            <h3>Drift & Tax-Loss Guard</h3>
+            <p>Continuously monitors factor drift and rebalances asset weights when deviation exceeds 3.5%, optimizing long-term capital gains.</p>
+            <div class="rebal-metric">
+              <span>Current Portfolio Drift:</span>
+              <strong>0.8% (Optimal)</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Floating AI Copilot Modal -->
+  <div id="copilotModal" class="modal-overlay hidden">
+    <div class="modal-box">
+      <div class="modal-head">
+        <strong>RIISE AI Copilot</strong>
+        <button id="closeCopilotBtn" class="close-x">×</button>
+      </div>
+      <div class="chat-body" id="chatBody">
+        <div class="msg bot">Hello! Ask me about your current SIP projection, step-up advantage, or QGLP asset mix.</div>
+      </div>
+      <div class="chat-quick">
+        <button class="quick-q" data-q="Explain my step-up advantage">Step-Up Advantage?</button>
+        <button class="quick-q" data-q="What is QGLP scoring?">What is QGLP?</button>
+      </div>
+      <form id="chatForm" class="chat-input-row">
+        <input type="text" id="chatInput" placeholder="Ask about your portfolio..." required>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
